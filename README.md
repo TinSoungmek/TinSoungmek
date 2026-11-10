@@ -41,8 +41,6 @@ I am a 3rd-year Computer Engineering student with a strong passion for bridging 
   * Designed comprehensive UML diagrams (Use Case, Class, Sequence) and structured the backend logic using Python (OOP).
 * **SWITCHR (Item Exchange Platform)** 🔄
   * Acted as a core Business/System Analyst, authoring 100% of the Use Cases, defining project scope, and mapping complex ER and State Machine diagrams.
-* **Smart City Initiative (Technical Documentation)** 📄
-  * Authored comprehensive Technical and Financial Proposals by analyzing core requirements from the official Terms of Reference (TOR).
 
 ---
 
