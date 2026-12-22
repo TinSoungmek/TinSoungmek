@@ -46,7 +46,7 @@ I am a 3rd-year Computer Engineering student with a strong passion for bridging 
 
 ### 📫 Let's Connect!
 <p align="left">
-<a href="mailto:tinza2547@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:tin.soungmek@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://linkedin.com/in/tin-soungmek-881778453"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
